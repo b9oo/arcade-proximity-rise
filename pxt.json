@@ -1,0 +1,15 @@
+{
+    "name": "arcade-proximity-rise",
+    "version": "1.0.0",
+    "description": "Proximity trigger that makes hidden blocks/platforms rise up (like Seven Seas)",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "proximity.ts"
+    ],
+    "public": true,
+    "targetVersions": {
+        "target": "arcade"
+    }
+}
